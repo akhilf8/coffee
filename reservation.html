@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    .a {
+      background-color: rgb(67, 93, 172);
+    }
+    .b {
+        background-image: linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.5)),url("images/t.webp");
+
+      width: 100%;
+      height: 900px;
+      background-size: cover;
+      background-repeat: no-repeat;
+      font-size: 50px;
+      color: rgb(0, 0, 0);
+      font-weight: 900;
+    }
+    table{
+        font-size:25px;
+        color: rgba(0, 0, 0, 0.718);
+        font-style:italic;
+
+
+
+    }
+    .c{
+        color: rgb(97, 28, 28);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-weight: 600;
+        font-size: 50px;
+        text-align: center;
+        background-image: linear-gradient(
+          to bottom,
+          rgb(33, 64, 158),
+          rgb(228, 216, 216)
+        );   
+    }
+    .c table{
+        color: rgb(0, 0, 0);
+    }
+    
+  </style>
+  <body>
+    <div align="center" class="a">
+      <h1 style="color: aliceblue; font-size: 96px">Brew & Bite 60 Cafe ☕</h1>
+      <p style="color: aliceblue; font-size: 30px">
+        Where Coffee Meets Conversation
+      </p>
+      <nav style="font-size: 30px">
+        <a
+          href="index.html"
+          style="color: rgb(174, 108, 63); text-decoration: none"
+          >Home</a
+        >
+        <a
+          href="about.html"
+          style="color: rgb(174, 108, 63); text-decoration: none"
+          >About</a
+        >
+        <a
+          href="reservation.html"
+          style="color: rgb(174, 108, 63); text-decoration: none"
+          >Reservation</a
+        >
+        <a
+          href="menu.html"
+          style="color: rgb(174, 108, 63); text-decoration: none"
+          >Menu</a
+        >
+      </nav>
+    </div>
+    <hr />
+    <div class="b" align="center">
+      <img />
+      <p>Upcoming Events 🎆</p>
+      <table border="2" cellspacing="0" cellpadding="5" width="50%">
+        <tr>
+          <td colspan="4"style="background-color: rgb(67, 93, 172);"  align="center"> Upcoming Events </style=>
+        </tr>
+        <tr>
+          <td style="background-color:  rgb(67, 93, 172);" align="center">Category</td>
+          <td style="background-color:  rgb(67, 93, 172);" align="center">Event</td>
+          <td style="background-color: rgb(67, 93, 172);" align="center">Date</td>
+          <td style="background-color: rgb(67, 93, 172);" align="center">Time</td>
+        </tr>
+
+        <tr>
+          <td rowspan="2" align="center"> 🎵Music</td>
+          <td>Live Acoustic Night</td>
+          <td>10 July 2026</td>
+          <td>8PM</td>
+        </tr>
+
+        <tr>
+          <td>DJ & Retro Music Night</td>
+          <td> 15 July 2026</td>
+          <td> 9PM</td>
+        </tr>
+
+        <tr>
+          <td rowspan="2">🎲 Fun & Games</td>
+          <td>Trivia Quiz Night</td>
+          <td>28 June 2026</td>
+          <td> 7PM</td>
+        </tr>
+        <tr>
+          <td>Board Game Evening</td>
+          <td> 30 June 2026</td>
+          <td> 10 PM</td>
+        </tr>
+      </table>
+      <hr>
+      <p>Reserve Your Table😋</p>
+      <p style="color: rgb(54, 54, 41);">Tell Us You're Coming and Lock in a Spot</p>
+    </div>
+    <div class="c" align="center">
+         <hr>Registration Form</hr>
+         <form action="">
+             <table  align="center" border="0" cellspacing="0" cellpadding="10" width="40%" height="50%">
+            <tr>
+                <td><label>Full Name</label></td>
+                <td><input type="text" placeholder="Enter your Name" required>
+                </td>
+            </tr>
+            <tr>
+                <td><label>E-mail</label></td>
+                <td><input type="email" placeholder="Enter E-mail"  required></td>
+            </tr>
+            <tr>
+                <td><label>Mobile Number</label></td>
+                <td><input type="number" placeholder="Enter Your Mobile Number"  required>
+                </td>
+            </tr>
+            <tr>
+                <td><label>Reservation Date </label></td>
+                <td><input type="date"  required></td>
+            </tr>
+            <tr>
+                <td><label>Reservation Time</label></td>
+                <td><input type="time"  required></td>
+            </tr>
+            <tr>
+                <td><label>Number of Guests</label></td>
+                <td><input type="number"  required></td>
+            </tr>
+            <tr>
+                <td><label>Occasion</label></td>
+                <td>
+                    <input type="radio" value="bi" name="oc">Birthday 
+                    <input type="radio" value="an" name="oc">Anniversary
+                    <input type="radio" value="ca" name="oc">Casual Visit
+            </td><br>
+            </tr>
+            <tr>
+                <td><label>Food Preference</label></td>
+                <td>
+                    <input type="checkbox"  name="veg">Vegeterian 
+                    <input type="checkbox"  name="vegan">Vegan
+                    <input type="checkbox"  name="non-veg">Non-Vegeterian
+                </td>
+            </tr>
+            <tr>
+                <td><label>City</label></td>
+                <td><input type="text"  required></td>
+            </tr>
+            <tr>
+                <td><label>Instagram Profile</label></td>
+                <td><input type="text"  required></td>
+            </tr>
+            <tr>
+                <td>Special Request</td>
+                <td><textarea  id="comments" name="comments" rows="4" cols="50"></textarea></td>   
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <input type="submit" name="Reserve Now" value="Reserve Now">
+                    <input type="reset" name="Reset" value="Reset">
+                    
+
+                </td>
+                <!-- <td></td> -->
+            </tr>
+         </table>
+
+         </form>
+    </div>
+     
+  </body>
+</html>
